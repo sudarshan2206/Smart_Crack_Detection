@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Trained weights are large and are produced locally
+*.keras
+*.h5
+*.pb
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# STM32CubeIDE / CubeMX build output
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.map
+*.su
+*.cyclo
+*.launch
