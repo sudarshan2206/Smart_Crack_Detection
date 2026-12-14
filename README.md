@@ -6,9 +6,6 @@ The rover drives on two DC motors. Infrared sensors over the rails and an ultras
 
 The motor, sensor, GPS, and GSM control was first written for Arduino. The same control loop was later moved to an STM32 Nucleo, with the pin map set in STM32CubeMX. The camera and the model stayed on the ESP32-CAM and a Python script.
 
-![Crack regions marked on a live camera frame](assets/crackdetection.jpg)
-
-A short recording of that live view is in [assets/demo.mp4](assets/demo.mp4).
 
 ## Workflow
 
